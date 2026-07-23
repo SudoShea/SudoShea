@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi all and welcome, I'm Shea 👋
 
-<!--
-**SudoShea/SudoShea** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I focus on **Linux Systems Administration**, **Network Infrastructure**, and **Security Automation**. 
+Currently building hands-on projects around RHEL environments, containerization, and automation tools.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Core Focus & Tools
+- **Operating Systems:** Red Hat Enterprise Linux (RHEL), Fedora, Debian
+- **Automation & Scripting:** Bash, Python, Ansible
+- **Networking & Security:** Container networking (Podman/Docker), DNS/Routing, Firewall configuration
+- **Infrastructure:** System hardening, IaC, Log Analysis
+
+---
+
+### 📌 What I'm Working On
+- 🔒 Automating CIS-aligned Linux system hardening scripts
+- 🌐 Documenting homelab network topologies and IaC playbooks
